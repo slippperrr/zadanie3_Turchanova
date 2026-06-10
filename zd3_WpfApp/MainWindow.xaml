@@ -1,0 +1,98 @@
+﻿<Window x:Class="zd3_WpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Отделы" Height="550" Width="500">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Margin="10">
+            <!-- Заголовок -->
+            <TextBlock Text="УПРАВЛЕНИЕ ОТДЕЛАМИ" FontSize="18" FontWeight="Bold" 
+                       HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+            <!-- МЕНЮ -->
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,10">
+                <ComboBox x:Name="cmbType" Width="120" Margin="5" SelectedIndex="0">
+                    <ComboBoxItem Content="Обычный отдел"/>
+                    <ComboBoxItem Content="Вредный отдел"/>
+                </ComboBox>
+
+                <ComboBox x:Name="cmbAction" Width="170" Margin="5" SelectedIndex="0">
+                    <ComboBoxItem Content="1. Добавить (все параметры)"/>
+                    <ComboBoxItem Content="2. Добавить (копировать)"/>
+                    <ComboBoxItem Content="3. Добавить (только название)"/>
+                    <ComboBoxItem Content="4. Удалить (по имени)"/>
+                    <ComboBoxItem Content="5. Удалить (по объекту)"/>
+                    <ComboBoxItem Content="6. Удалить (по индексу)"/>
+                </ComboBox>
+
+                <Button x:Name="btnGo" Content="Выполнить" Width="80" Margin="5" 
+                        Click="BtnGo_Click" Background="LightBlue"/>
+            </StackPanel>
+
+            <!-- ПОЛЯ ВВОДА С ПОДПИСЯМИ -->
+            <Border BorderBrush="Gray" BorderThickness="1" Padding="5" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="ОБЩИЕ ПАРАМЕТРЫ" FontWeight="Bold" Margin="0,0,0,5"/>
+
+                    <TextBlock Text="Название отдела:" Margin="0,5,0,0"/>
+                    <TextBox x:Name="txtName" Margin="0,2,0,5"/>
+
+                    <TextBlock Text="Базовый оклад (руб):"/>
+                    <TextBox x:Name="txtSalary" Margin="0,2,0,5"/>
+
+                    <TextBlock Text="Коэффициент (%):"/>
+                    <TextBox x:Name="txtCoef" Margin="0,2,0,5"/>
+
+                    <TextBlock Text="Бюджет (руб):"/>
+                    <TextBox x:Name="txtBudget" Margin="0,2,0,5"/>
+
+                    <TextBlock Text="Руководитель:"/>
+                    <TextBox x:Name="txtHead" Margin="0,2,0,5"/>
+                </StackPanel>
+            </Border>
+
+            <!-- ПОЛЯ ДЛЯ ВРЕДНОГО ОТДЕЛА -->
+            <Border x:Name="pnlHazard" BorderBrush="Gray" BorderThickness="1" Padding="5" 
+                    Margin="0,0,0,10" Visibility="Collapsed">
+                <StackPanel>
+                    <TextBlock Text="ВРЕДНЫЙ ОТДЕЛ" FontWeight="Bold" Margin="0,0,0,5"/>
+
+                    <TextBlock Text="Вредность (0-3):"/>
+                    <TextBox x:Name="txtHarm" Margin="0,2,0,5"/>
+
+                    <TextBlock Text="Спецзащита:"/>
+                    <CheckBox x:Name="chkProtection" Margin="0,5,0,5" Content="Есть спецзащита"/>
+
+                    <TextBlock Text="Класс вредности:"/>
+                    <ComboBox x:Name="cmbClass" Margin="0,2,0,5" SelectedIndex="0">
+                        <ComboBoxItem Content="Низкий"/>
+                        <ComboBoxItem Content="Средний"/>
+                        <ComboBoxItem Content="Высокий"/>
+                        <ComboBoxItem Content="Очень высокий"/>
+                    </ComboBox>
+                </StackPanel>
+            </Border>
+
+            <!-- ПОИСК -->
+            <Border BorderBrush="Gray" BorderThickness="1" Padding="5" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="ПОИСК ПО НАЗВАНИЮ" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <TextBox x:Name="txtSearch" TextChanged="TxtSearch_TextChanged"/>
+                </StackPanel>
+            </Border>
+
+            <!-- СПИСОК ОТДЕЛОВ -->
+            <Border BorderBrush="Gray" BorderThickness="1" Padding="5" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="СПИСОК ОТДЕЛОВ" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <ListBox x:Name="lstDepartments" Height="150" FontSize="11"/>
+                </StackPanel>
+            </Border>
+
+            <!-- СТАТИСТИКА -->
+            <Border Background="LightGray" Padding="5" CornerRadius="5">
+                <TextBlock x:Name="lblStats" FontWeight="Bold"/>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

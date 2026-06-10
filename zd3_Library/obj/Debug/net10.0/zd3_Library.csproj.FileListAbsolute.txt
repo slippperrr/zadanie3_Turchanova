@@ -1,0 +1,11 @@
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\bin\Debug\net10.0\zd3_Library.deps.json
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\bin\Debug\net10.0\zd3_Library.dll
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\bin\Debug\net10.0\zd3_Library.pdb
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\obj\Debug\net10.0\zd3_Library.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\obj\Debug\net10.0\zd3_Library.AssemblyInfoInputs.cache
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\obj\Debug\net10.0\zd3_Library.AssemblyInfo.cs
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\obj\Debug\net10.0\zd3_Library.csproj.CoreCompileInputs.cache
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\obj\Debug\net10.0\zd3_Library.dll
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\obj\Debug\net10.0\refint\zd3_Library.dll
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\obj\Debug\net10.0\zd3_Library.pdb
+C:\Users\dashi\OneDrive\Рабочий стол\PRAKTIKA\zd3_Library\zd3_Library\obj\Debug\net10.0\ref\zd3_Library.dll
